@@ -5,7 +5,9 @@ It should be taken as a guideline rather than a strict guide to follow.
 ## global application
 The Application is regrouped in 6 principal views :
 * Feed
-  * trending, home, my bet
+  * trending
+  * home
+  * my bet
 * Bet creation
 * Bet detail 
 * User profile
