@@ -26,7 +26,7 @@ The feed view is the principal view of the app. This view can be populated with 
 <p align="center">
   <img src="img/feed.png" />
 <br>Feed view
-</p>\
+</p>
 The bets are in a "neverending" feed, which means that as long as the user scrolls, the app continues to do API calls and provide new bets as necessary. (See reddit, facebook, etc...)
 
 ## Bet creation
@@ -34,7 +34,7 @@ A bet can be created from the bottom menubar.
 <p align="center">
   <img src="img/new_bet.png" />
 <br>Bet creation
-</p>\
+</p>
 The bet creation view is a form that makes the user prepare a bet to put online. It is straightforward. A bet is composed of a title, a desc, and a two choices.
 
 ## Bet detail
@@ -42,7 +42,7 @@ A bet card can be clicked anytime to see it in detail. From the detailed vue, a 
 <p align="center">
   <img src="img/bet_detail.png" />
 <br>Bet details
-</p>\
+</p>
 This view is also used by the creator of the bet to close it (closing a bet means that no user can bet anymore, it is pending for result) and to reveal the winner via a little popup not shown here.
 
 ## User settings
@@ -50,7 +50,7 @@ The user settings are used to change the user details.
 <p align="center">
   <img src="img/user_settings.png" />
 <br>User settings
-</p>\
+</p>
 The "buy betcoins" is used to simulate a false economy using the virtual money "betcoin". for this little app, the money is acquired by clicking this button.
 
 ## User profile
@@ -58,7 +58,7 @@ The user profile is an "advanced feature" view (might not be as complete in the 
 <p align="center">
   <img src="img/user_profile.png" />
 <br>User profile
-</p>\
+</p>
 The profile is used to follow someone, spy on this user's follows, and eventually have informations such as statistics (a little preview of the possibility of having leaderboards) and bet history (to rebound into the bets).
 
 ## Search friend
@@ -66,14 +66,14 @@ The search friend view is used to find known friends on the app.
 <p align="center">
   <img src="img/search_friend.png" />
 <br>Search friend
-</p>\
+</p>
 The view is necessary to find someone outside of the "trending" feed - for example, when a user joins the app knowing another user and wanting to add him to his feed instantly.
 
 ## Approved
 THESE MOCKUPS ARE APPROVED. (source : see the stamp below)
 <p align="center">
   <img src="img/approved.png" />
-</p>\
+</p>
 THIS PROJECT IS APPROVED. (source : see the stamp above)
 
 ## More
