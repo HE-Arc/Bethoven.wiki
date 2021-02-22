@@ -1,4 +1,4 @@
-# Mockups
+# Design
 The mockups represent a first draft of the general design of the application. It is used to define the scope and core functionnalities of Bethoven.\
 It should be taken as a guideline rather than a strict guide to follow.
 
