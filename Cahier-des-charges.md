@@ -3,7 +3,14 @@
 Julien Dos Santos Ferreira, Maxime Welcklen, Rajinth Ravindranathan
 
 ## Objectifs
-* Réaliser une application web en utilisant Django. 
+* Make a webapp using django
+
+## Technologies
+* Django (backend)
+* VueJS (frontend)
+* Deployment using NGinx on docker
+* Github for CD
+  * Capistrano might be used for continuous delivery
 
 ## Calendrier
 * Final render : 19 avril 2021
