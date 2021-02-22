@@ -1,7 +1,25 @@
 # Mockups
 
-<span style="display:block;text-align:right">![feed](img/feed.png)</span>
+
+## Feed
 
 <p align="center">
   <img src="img/feed.png" />
-</p>
+</p>\
+_Feed view_
+
+## Bet creation
+<p align="center">
+  <img src="img/new_bet.png" />
+</p>\
+_Bet creation view_
+
+## Bet detail
+
+## User settings
+
+## User profile
+
+## Search friend
+
+## Approved
