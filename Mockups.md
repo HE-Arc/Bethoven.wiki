@@ -5,7 +5,7 @@
 
 <p align="center">
   <img src="img/feed.png" />
-\_Feed view_
+<br>_Feed view_
 </p>\
 
 
