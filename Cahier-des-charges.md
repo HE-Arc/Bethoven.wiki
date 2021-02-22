@@ -1,4 +1,4 @@
-# Cahier des charges
+# Specifications
 ## Groupe 
 Julien Dos Santos Ferreira, Maxime Welcklen, Rajinth Ravindranathan
 
@@ -13,7 +13,7 @@ Julien Dos Santos Ferreira, Maxime Welcklen, Rajinth Ravindranathan
   * Capistrano might be used for continuous delivery
 
 ## Calendrier
-* Final render : 19 avril 2021
+* Final release : 19 avril 2021
 
 
 ## Description
