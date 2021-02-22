@@ -6,9 +6,11 @@ Julien Dos Santos Ferreira, Maxime Welcklen, Rajinth Ravindranathan
 * Réaliser une application web en utilisant Django. 
 
 ## Calendrier
-* 
-## Description
+* Final render : 12 avril 2021
 
+
+## Description
+This specifications is realized with the MoSCoW standard. (https://fr.wikipedia.org/wiki/M%C3%A9thode_MoSCoW)
 
 ## Must have
 * Navigation bar
@@ -30,6 +32,7 @@ Julien Dos Santos Ferreira, Maxime Welcklen, Rajinth Ravindranathan
 * Bet history in bet detail
 * Commentary in bet detail
 * Profil view in detail with lasts bet
+* PWA manifest
 
 ## Won't have
 * Strip API for payment
