@@ -5,8 +5,9 @@
 
 <p align="center">
   <img src="img/feed.png" />
+\_Feed view_
 </p>\
-_Feed view_
+
 
 ## Bet creation
 <p align="center">
