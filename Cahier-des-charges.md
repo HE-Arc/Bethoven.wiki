@@ -6,11 +6,11 @@ Julien Dos Santos Ferreira, Maxime Welcklen, Rajinth Ravindranathan
 * Réaliser une application web en utilisant Django. 
 
 ## Calendrier
-* Final render : 12 avril 2021
+* Final render : 19 avril 2021
 
 
 ## Description
-This specifications is realized with the MoSCoW standard. (https://fr.wikipedia.org/wiki/M%C3%A9thode_MoSCoW)
+This specification is realized with the MoSCoW standard. (https://fr.wikipedia.org/wiki/M%C3%A9thode_MoSCoW)
 
 ## Must have
 * Navigation bar
