@@ -4,7 +4,7 @@ The database is conceived using firstly a relational schema approach, which spec
 ## Relational model
 <p align="center">
   <img src="img/DB_relational_schema.png" />
-<br>Feed view
+<br>Relational model
 </p>
 
 ## Database schema
