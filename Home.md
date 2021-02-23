@@ -3,3 +3,4 @@ Welcome to the Bethoven wiki!
  - [Cahier des charge](cahier-des-charges)
  - [Mockups](Mockups)
  - [Diagramme de base de donnée](diagramme-de-base-de-donnée)
+ - [See the diagrams and schema here](Diagrams)
